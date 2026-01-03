@@ -1,2 +1,3 @@
-# mtc-frontend-dev
-javascript Code for MTC
+
+# This is dev javascript repository for frontend developers.
+The infra was last modified by: Triangular Cover
